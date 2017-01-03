@@ -1,2 +1,2 @@
 # Impressions
-![creation of a group](./create.PNG)
+![creation of a group](./wiki/create.PNG)
