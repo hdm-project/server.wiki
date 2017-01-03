@@ -1,5 +1,4 @@
 # Impressions
-Creating a Group  
-![creation of a group](./wiki/create.PNG)  
-Joining in Progress  
-![logging in](./wiki/logging_in.PNG)  
+
+Creating a Group | Joining in Progress  
+![creation of a group](./wiki/create.PNG) | ![logging in](./wiki/logging_in.PNG)  
